@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://yallouche90-beep.github.io/japon-en-avance/sitemap.xml

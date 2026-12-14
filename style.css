@@ -1,0 +1,93 @@
+:root{--ai:#1C2B4A;--paper:#F5F6F3;--matcha:#3F6B4D;--matcha-soft:#DDE8DF;--sakura:#F1D9DC;--sumi:#22252B;--mute:#5A606B;--line:#D9DCD6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--sumi);font:400 1.0625rem/1.7 "Zen Kaku Gothic New",system-ui,sans-serif}
+h1,h2,h3{font-family:"Shippori Mincho",Georgia,serif;font-weight:700;color:var(--ai);line-height:1.2;margin:0 0 .6em}
+h1{font-size:clamp(2.2rem,5.5vw,4rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3.2vw,2.2rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1.1em}
+a{color:var(--matcha);text-underline-offset:3px}
+a:hover{color:var(--ai)}
+:focus-visible{outline:3px solid var(--matcha);outline-offset:3px;border-radius:2px}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
+.narrow{max-width:700px;margin:0 auto;padding:0 1.5rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+/* header */
+.site-header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:.9rem;padding-bottom:.9rem}
+.brand{font-family:"Shippori Mincho",serif;font-weight:700;font-size:1.3rem;color:var(--ai);text-decoration:none}
+.brand span{display:inline-grid;place-items:center;width:1.9em;height:1.9em;background:var(--ai);color:var(--paper);margin-right:.5em;font-size:.85em}
+.nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+.nav a{color:var(--sumi);text-decoration:none;font-weight:500;padding:.2rem 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a[aria-current]{border-color:var(--matcha);color:var(--ai)}
+/* hero */
+.hero{padding:clamp(3rem,8vw,6rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.hero .wrap{display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center}
+.hero p.lead{font-size:1.2rem;color:var(--mute);max-width:34em}
+.vertical{writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;font-size:clamp(5rem,13vw,10rem);line-height:1;color:var(--ai);margin:0;letter-spacing:.08em;border-left:1px solid var(--line);padding-left:1.5rem}
+.vertical small{display:block;writing-mode:horizontal-tb;font:500 .85rem "Zen Kaku Gothic New",sans-serif;letter-spacing:0;color:var(--mute);margin-top:1rem;max-width:11em}
+.btn{display:inline-block;background:var(--ai);color:#fff;padding:.85rem 1.6rem;text-decoration:none;font-weight:700;border:2px solid var(--ai);transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--ai)}
+.btn.alt{background:transparent;color:var(--ai);margin-left:.6rem}
+.btn.alt:hover{background:var(--ai);color:#fff}
+/* sections */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.sec-head{max-width:40em;margin-bottom:2rem}
+.sec-head p{color:var(--mute)}
+/* guides */
+.guides{display:grid;grid-template-columns:repeat(2,1fr);gap:2.5rem 2rem}
+.guide{display:flex;flex-direction:column;color:inherit;text-decoration:none}
+.guide img{aspect-ratio:4/3;object-fit:cover;width:100%;background:var(--matcha-soft)}
+.guide.first{grid-column:1/-1;display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center}
+.guide .tag{display:inline-block;background:var(--sakura);color:var(--ai);padding:.1rem .7rem;font-size:.85rem;font-weight:700;margin:1rem 0 .6rem}
+.guide.first .tag{margin-top:0}
+.guide h3{transition:color .2s}
+.guide:hover h3{color:var(--matcha)}
+.guide p{color:var(--mute);margin:0}
+/* method */
+.method{background:var(--ai);color:#E8EBF2}
+.method h2,.method h3{color:#fff}
+.method .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.method .col{border-left:3px solid var(--sakura);padding-left:1.2rem}
+.method p{color:#C9CFDD;margin:0}
+/* newsletter */
+.news{background:var(--sakura)}
+.news .box{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+form.inline{display:flex;gap:.5rem;flex-wrap:wrap}
+input,textarea{font:inherit;padding:.8rem 1rem;border:2px solid var(--ai);background:#fff;color:var(--sumi);width:100%}
+form.inline input{flex:1 1 220px;width:auto}
+form.inline button,form button{font:inherit;font-weight:700;background:var(--ai);color:#fff;border:2px solid var(--ai);padding:.8rem 1.4rem;cursor:pointer}
+form.inline button:hover,form button:hover{background:transparent;color:var(--ai)}
+label{display:block;font-weight:700;margin:1rem 0 .3rem}
+.small{font-size:.9rem;color:var(--mute)}
+/* article */
+.art-hero{padding:3rem 0 1.5rem}
+.meta{color:var(--mute);font-size:.95rem;margin-bottom:1rem}
+.art-img{aspect-ratio:16/8;object-fit:cover;width:100%;margin:1.5rem 0 2.5rem;background:var(--matcha-soft)}
+.prose h2{margin-top:2.2em;font-size:1.7rem}
+.prose h3{margin-top:1.6em}
+.prose ul,.prose ol{padding-left:1.2em}.prose li{margin-bottom:.5em}
+.note{background:var(--matcha-soft);border-left:4px solid var(--matcha);padding:1rem 1.2rem;margin:1.8rem 0;font-size:.98rem}
+.note p:last-child{margin:0}
+.pick{border:1px solid var(--line);background:#fff;padding:1.1rem 1.3rem;margin:1rem 0}
+.pick h3{margin:0 0 .3em;font-size:1.1rem}
+.pick p{margin:0;color:var(--mute);font-size:.98rem}
+table{border-collapse:collapse;width:100%;margin:1.5rem 0;font-size:.98rem}
+th,td{border:1px solid var(--line);padding:.6rem .8rem;text-align:left;vertical-align:top}
+th{background:var(--matcha-soft);color:var(--ai)}
+.related{border-top:1px solid var(--line);margin-top:3rem;padding-top:2rem}
+/* footer */
+.site-footer{background:var(--sumi);color:#C9CCD3;padding:3rem 0 2rem;font-size:.96rem}
+.site-footer a{color:#fff}
+.site-footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-family:"Shippori Mincho",serif}
+.site-footer ul{list-style:none;padding:0;margin:0}.site-footer li{margin-bottom:.3rem}
+.copy{border-top:1px solid #3A3E47;margin-top:2rem;padding-top:1rem;font-size:.85rem}
+@media(max-width:760px){
+.hero .wrap,.news .box,.guide.first,.method .cols,.site-footer .cols,.guides{grid-template-columns:1fr}
+.vertical{writing-mode:horizontal-tb;border:0;padding:0;font-size:4rem;order:-1}
+.btn.alt{margin:.6rem 0 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
