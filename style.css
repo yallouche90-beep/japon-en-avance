@@ -10,7 +10,7 @@ p{margin:0 0 1.1em}
 a{color:var(--matcha);text-underline-offset:3px}
 a:hover{color:var(--ai)}
 :focus-visible{outline:3px solid var(--matcha);outline-offset:3px;border-radius:2px}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
 .narrow{max-width:700px;margin:0 auto;padding:0 1.5rem}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
