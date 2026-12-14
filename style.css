@@ -91,3 +91,15 @@ th{background:var(--matcha-soft);color:var(--ai)}
 .btn.alt{margin:.6rem 0 0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* tuiles et bandeaux sans photo */
+.tile,.art-band{display:grid;place-items:center;font-family:"Shippori Mincho",serif;color:var(--ai);font-weight:700}
+.tile{aspect-ratio:4/3;font-size:clamp(3rem,8vw,5rem)}
+.t1,.b1{background:var(--matcha-soft)}
+.t2,.b2{background:var(--sakura)}
+.t3,.b3{background:#DCE1EC}
+.art-band{aspect-ratio:16/6;font-size:clamp(4rem,14vw,8rem);margin:1.5rem 0 2.5rem}
+.guides{grid-template-columns:repeat(6,1fr)}
+.guide.first{grid-column:1/-1}
+.guide:nth-child(2),.guide:nth-child(3),.guide:nth-child(4){grid-column:span 2}
+.guide:nth-child(5),.guide:nth-child(6){grid-column:span 3}
+@media(max-width:760px){.guide:nth-child(n){grid-column:1/-1}.guides{grid-template-columns:1fr}}
