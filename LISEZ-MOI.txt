@@ -1,0 +1,15 @@
+JAPON EN AVANCE — VERSION DE TRAVAIL AMÉLIORÉE
+
+Cette archive est une copie de travail complète. Elle n'a pas été publiée sur GitHub.
+
+Contenu : nouvelle page d'accueil, six guides réécrits et enrichis à partir des sujets et contenus transmis, pages À propos / Contact / Mentions légales / 404, feuille de style responsive, images locales, favicon, robots.txt et sitemap.xml.
+
+Avant mise en ligne :
+- Compléter les mentions légales avec les informations officielles de l'éditeur après validation administrative.
+- Tester l'affichage sur mobile et ordinateur.
+- Vérifier les liens externes et les images.
+- Avant d'activer une newsletter ou des liens affiliés, ajouter les informations légales et mécanismes de consentement requis.
+
+Aucun lien affilié ni formulaire de newsletter n'est activé dans cette version.
+
+Nouveautés de cette évolution : glossaire japonais, quiz interactif et espace boutique préparé. Les liens affiliés Amazon et autres partenaires ne sont pas encore activés : les identifiants/liens doivent être fournis et vérifiés avant publication.
