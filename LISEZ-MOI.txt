@@ -1,20 +1,39 @@
-JAPON EN AVANCE — VERSION MIXTE DE TRAVAIL
+JAPON EN AVANCE — VERSION COMPLÈTE (pro + boutique + guides PDF + nouveaux articles + ambiance zen)
 
-Cette archive rassemble :
-- la ligne éditoriale élargie « Le Japon d’aujourd’hui, les idées de demain » ;
-- le design magazine sobre et chaleureux ;
-- les six guides pratiques et leurs pages d’articles ;
-- le comparatif France/Japon, le glossaire et le quiz ;
-- la rubrique boutique présentée comme sélection en préparation ;
-- une navigation mobile avec bouton fonctionnel et fermeture clavier/clic extérieur ;
-- les pages À propos, Contact et Mentions légales.
+NOUVEAUTÉS DE CETTE VERSION
+============================
 
-IMPORTANT AVANT PUBLICATION
-1. Ne pas publier mentions.html avant d’avoir remplacé tous les champs à compléter et vérifié les mentions applicables à la situation administrative réelle.
-2. Le formulaire de contact / éventuel service tiers doit être testé et sa politique de confidentialité vérifiée avant activation publique.
-3. Les liens affiliés Amazon et autres partenaires ne sont pas encore activés : ajouter uniquement les liens réels, vérifier les produits et afficher les mentions de transparence requises.
-4. La newsletter n’est pas encore un formulaire d’inscription fonctionnel.
-5. L’agenda japonais en France et l’annuaire « Le Japon près de chez vous » restent à construire avec des événements et lieux vérifiés ; aucune donnée locale n’a été inventée.
-6. Cette archive n’a pas été publiée sur GitHub Pages.
+1. GUIDES PDF PRÊTS POUR PAYHIP (dossier /guides/)
+   - Guide-Routine-JBeauty-Japon-en-Avance.pdf
+   - Guide-The-Matcha-Japon-en-Avance.pdf
+   + versions Markdown éditables
 
-Domaine GitHub Pages prévu : https://yallouche90-beep.github.io/japon-en-avance/
+2. DEUX NOUVEAUX ARTICLES
+   - articles/kaizen-quotidien.html
+   - articles/furoshiki-art-emballage.html
+   (déjà intégrés à la page d’accueil)
+
+3. AMBIANCE SONORE ZEN (optionnelle)
+   - Bouton flottant en bas à droite sur toutes les pages
+   - Le visiteur choisit de lancer ou non (démarre toujours arrêté)
+   - Volume modéré, boucle
+   → ACTION REQUISE : placez un fichier MP3 royalty-free nommé exactement :
+        audio/zen.mp3
+     Sources recommandées (gratuites / commercial OK) :
+     - Pixabay (licence Content License)
+     - freemusicbgm.booth.pm (commercial OK, crédit optionnel)
+     - VibeWave Japanese Zen tracks
+
+4. BOUTIQUE + LIENS AFFILIÉS (déjà en place)
+   - Remplacez VOTRE_TAG-21 par votre ID Amazon Associés
+   - Remplacez les liens https://payhip.com/ par vos vrais liens Payhip
+
+STRUCTURE
+---------
+/guides/          → PDF + Markdown
+/audio/           → placez zen.mp3 ici
+/js/zen-player.js → lecteur audio
+/articles/        → 8 guides maintenant
+boutique.html     → sélection produits
+
+Contact : japonenavance@gmail.com

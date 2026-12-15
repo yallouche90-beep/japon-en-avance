@@ -1,0 +1,11 @@
+VERSION DE TRAVAIL — NE PAS PUBLIER TELLE QUELLE
+
+Améliorations apportées dans cette préparation :
+- lecteur audio facultatif : silence par défaut, activation manuelle uniquement ;
+- mémorisation locale du choix silence/zen sans démarrage automatique ;
+- libellés accessibles et volume modéré ;
+- correction du titre et de la description SEO de la page du quiz.
+
+BLOCAGE AVANT PUBLICATION : la licence du fichier audio fourni doit être vérifiée.
+Les liens Payhip et l'identifiant Amazon de démonstration restent à remplacer par les
+véritables liens/identifiants du propriétaire. Les mentions légales restent à compléter.
