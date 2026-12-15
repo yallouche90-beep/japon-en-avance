@@ -1,0 +1,13 @@
+JAPON EN AVANCE — VERSION DE TRAVAIL RESPONSIVE + AUDIO
+
+Cette archive est une version de travail, pas une version validée pour publication.
+
+Modifications :
+- Ajustements CSS de sécurité pour limiter les débordements horizontaux sur mobile.
+- Lecteur audio avec deux choix explicites : Zen et Silence.
+- Aucun démarrage automatique ; le choix est mémorisé dans le navigateur.
+- MP3 fourni par l’utilisateur placé dans audio/zen.mp3.
+
+IMPORTANT : avant publication, conserver la page exacte Pixabay du morceau et vérifier que sa licence permet bien la diffusion intégrée sur un site commercial. Le nom du fichier seul ne constitue pas une preuve de licence.
+
+À tester avant déploiement : menu mobile, affichage à plusieurs largeurs, lecture/pause audio et navigation sur toutes les pages. Ne pas remplacer le site GitHub avant validation de l’utilisateur.
