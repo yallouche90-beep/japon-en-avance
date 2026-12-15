@@ -1,15 +1,20 @@
-JAPON EN AVANCE — VERSION DE TRAVAIL AMÉLIORÉE
+JAPON EN AVANCE — VERSION MIXTE DE TRAVAIL
 
-Cette archive est une copie de travail complète. Elle n'a pas été publiée sur GitHub.
+Cette archive rassemble :
+- la ligne éditoriale élargie « Le Japon d’aujourd’hui, les idées de demain » ;
+- le design magazine sobre et chaleureux ;
+- les six guides pratiques et leurs pages d’articles ;
+- le comparatif France/Japon, le glossaire et le quiz ;
+- la rubrique boutique présentée comme sélection en préparation ;
+- une navigation mobile avec bouton fonctionnel et fermeture clavier/clic extérieur ;
+- les pages À propos, Contact et Mentions légales.
 
-Contenu : nouvelle page d'accueil, six guides réécrits et enrichis à partir des sujets et contenus transmis, pages À propos / Contact / Mentions légales / 404, feuille de style responsive, images locales, favicon, robots.txt et sitemap.xml.
+IMPORTANT AVANT PUBLICATION
+1. Ne pas publier mentions.html avant d’avoir remplacé tous les champs à compléter et vérifié les mentions applicables à la situation administrative réelle.
+2. Le formulaire de contact / éventuel service tiers doit être testé et sa politique de confidentialité vérifiée avant activation publique.
+3. Les liens affiliés Amazon et autres partenaires ne sont pas encore activés : ajouter uniquement les liens réels, vérifier les produits et afficher les mentions de transparence requises.
+4. La newsletter n’est pas encore un formulaire d’inscription fonctionnel.
+5. L’agenda japonais en France et l’annuaire « Le Japon près de chez vous » restent à construire avec des événements et lieux vérifiés ; aucune donnée locale n’a été inventée.
+6. Cette archive n’a pas été publiée sur GitHub Pages.
 
-Avant mise en ligne :
-- Compléter les mentions légales avec les informations officielles de l'éditeur après validation administrative.
-- Tester l'affichage sur mobile et ordinateur.
-- Vérifier les liens externes et les images.
-- Avant d'activer une newsletter ou des liens affiliés, ajouter les informations légales et mécanismes de consentement requis.
-
-Aucun lien affilié ni formulaire de newsletter n'est activé dans cette version.
-
-Nouveautés de cette évolution : glossaire japonais, quiz interactif et espace boutique préparé. Les liens affiliés Amazon et autres partenaires ne sont pas encore activés : les identifiants/liens doivent être fournis et vérifiés avant publication.
+Domaine GitHub Pages prévu : https://yallouche90-beep.github.io/japon-en-avance/
